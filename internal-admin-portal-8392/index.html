@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Restricted Access</h1>
+    </header>
+    <main>
+        <div class="login-container">
+            <div class="login-card">
+                <form id="loginForm">
+                    <label for="username">Username:</label><br>
+                    <input type="text" id="username" name="username"><br>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password"><br><br>
+                    <input type="submit" value="Login">
+                    <script>
+                        // admin logic with credentials in JS
+                        const validUser = 'admin';
+                        const validPass = '1234';
+
+                        window.addEventListener('DOMContentLoaded', () => {
+                            const loginForm = document.getElementById('loginForm');
+                            const message = document.getElementById('message');
+
+                            loginForm.addEventListener('submit', (e) => {
+                                e.preventDefault();
+                                const user = document.getElementById('username').value;
+                                const pass = document.getElementById('password').value;
+                                if (user === validUser && pass === validPass) {
+                                    window.location.href = 'dashboard.html';
+                                } else {
+                                    message.textContent = 'Invalid credentials';
+                                }
+                            });
+                        });
+
+                    </script>
+                </form>
+                <p id="message"></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 GhostSecure</p>
+    </footer>
+</body>
+
+</html>

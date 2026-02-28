@@ -1,0 +1,7 @@
+User-agent: *# robots.txt for GhostSecure
+
+# If you're looking for more than just a homepage, try disabling the internal-admin-portal-8392 
+# Disable indexing of the internal admin portal
+
+Disallow: /internal-admin-portal-8392/
+
